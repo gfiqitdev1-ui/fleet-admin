@@ -1,0 +1,10 @@
+node_modules
+dist
+scripts/dist
+.env.local
+*.env
+
+# Service account keys — NEVER commit these
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
