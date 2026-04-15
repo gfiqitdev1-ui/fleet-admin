@@ -1,4 +1,3 @@
-import React from 'react';
 import { useAdminGuard } from '../auth/useAdminGuard';
 import { useAuth } from '../auth/AuthProvider';
 
