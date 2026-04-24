@@ -1,9 +1,11 @@
 import { callFn } from '../firebase';
+import type { ParTurnsConfig } from '../hooks/useCampaignConfig';
 
 interface CampaignPatch {
   maxPlayableLevel?:   number;
   shipBattleCapLevel?: number;
   paywallLevel?:       number;
+  parTurns?:           ParTurnsConfig;
 }
 
 export function setCampaignConfig(patch: CampaignPatch, reason: string) {
